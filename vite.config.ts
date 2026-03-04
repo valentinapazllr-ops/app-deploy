@@ -6,7 +6,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Ejemplo-Deploy/', // Reemplaza esto con el nombre real de tu repositorio de GitHub si usas GitHub Pages
+  base: '/app-deploy/', // Actualizado para coincidir con tu repositorio
   plugins: [
     vue(),
     vueDevTools(),
